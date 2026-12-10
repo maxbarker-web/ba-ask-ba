@@ -1,0 +1,89 @@
+{
+  "message": "Here are three vegetarian dinner ideas, depending on what you’re in the mood for.",
+  "recipes": [
+    {
+      "id": "6abb9b5aaa2a438ffa7dd623",
+      "title": "Easy Vegetarian Enchiladas",
+      "url": "www.bonappetit.com/recipe/epi-syn-vegetarian-enchiladas",
+      "image": "assets.bonappetit.com/photos/6abb9b5ac973182f06daa660/original/pass/vegetarian-enchiladas_RECIPE_042524_5176_VOG_final.jpg",
+      "description": "",
+      "ingredients": "Ingredients. 2 Tbsp. extravirgin olive oil, 1 medium green bell pepper, ribs and seeds removed, finely chopped, 1 medium red bell pepper, ribs and seeds removed, finely chopped, 1 medium yellow onion, finely chopped, 3 garlic cloves, finely grated, ½ cup finely chopped cilantro; plus leaves with tender stems for serving (optional), 1 Tbsp. Diamond Crystal or 1¾ tsp. Morton kosher salt, plus more, 1 Tbsp. ground cumin, 2 tsp. dried oregano, 2 15oz. cans black beans, rinsed, 1 19oz. can red enchilada sauce (such as Old El Paso), divided, 12 oz. pepper Jack cheese, coarsely grated, divided, 16 small flour or corn tortillas, divided, Sliced avocado, sliced red onion, sour cream, and lime wedges (for serving; optional).",
+      "tags": [
+        "Avocado",
+        "Bell Pepper",
+        "Black Bean",
+        "Cheese",
+        "Cilantro",
+        "Easy",
+        "Epicurious",
+        "Garlic",
+        "Lime",
+        "Mexican",
+        "Monterey Jack",
+        "Nut-Free",
+        "Onion",
+        "Oregano",
+        "Oven Bake",
+        "Quick",
+        "Red Onion",
+        "Vegetarian",
+        "Weeknight Meals"
+      ],
+      "rating": null,
+      "reason": "Black beans, peppers, and melted cheese make this an easy, comforting vegetarian dinner."
+    },
+    {
+      "id": "6aa257182f8f7421456a64e8",
+      "title": "A Vegetarian’s Dream Sweet Potato Dinner",
+      "url": "www.bonappetit.com/recipe/epi-syn-sweet-potato-dinner-with-mushrooms-lentils-and-feta-tahini-sauce",
+      "image": "assets.bonappetit.com/photos/6aa25717fcd2314573016276/original/pass/SweetPotatoes_RECIPE_INSET_091219_5375.jpg",
+      "description": "",
+      "ingredients": "Ingredients. 6 small sweet potatoes (garnet yams), halved lengthwise, 7 Tbsp. extravirgin olive oil, divided, plus more for drizzling, 1 tsp. kosher salt, divided, plus more, 1 1/4 tsp. freshly ground black pepper, divided, 1/2 cup black or green lentils, 1/2 lb. maitake mushrooms, trimmed, torn into pieces, 6 oz. feta, crumbled (about 1 cup), 1/4 cup tahini, 1 small garlic clove, crushed, 1/4 cup fresh lemon juice, divided, 1 bunch dill, coarsely chopped (about 1 1/2 cups), divided, 2 scallions, finely chopped.",
+      "tags": [
+        "Black Lentil",
+        "Dinner",
+        "Epicurious",
+        "Gluten-Free",
+        "Green Lentil",
+        "Lunch",
+        "Main",
+        "Stew",
+        "Sweet Potato",
+        "Thanksgiving",
+        "Vegetarian"
+      ],
+      "rating": 4,
+      "reason": "Sweet potatoes, lentils, and mushrooms make a hearty combination, with feta and tahini to finish."
+    },
+    {
+      "id": "6245fb2388653633994e5a7f",
+      "title": "Weeknight-Fancy Ravioli With Creamy Peas",
+      "url": "www.bonappetit.com/recipe/weeknight-fancy-ravioli-with-creamy-peas",
+      "image": "assets.bonappetit.com/photos/62422c4809618646959d68ce/original/pass/0328-ravioli-creamy-pea-sauce-lede.jpg",
+      "description": "",
+      "ingredients": "Ingredients. Kosher salt, 1 10oz. package frozen peas (about 2 cups), 1 cup (lightly packed) basil leaves, plus more torn for serving, ½ cup finely grated Parmesan, plus more for serving, 4 Tbsp. unsalted butter, divided, 16 20 oz. fresh or frozen ravioli, ¼ cup coarsely chopped raw pistachios or walnuts, 1 tsp. Aleppostyle pepper, ½ lemon.",
+      "tags": [
+        "Basil",
+        "Dinner",
+        "Easy",
+        "Healthyish",
+        "Pasta",
+        "Pasta & Noodles",
+        "Pistachio",
+        "Quick",
+        "Ravioli",
+        "Simmer",
+        "Vegetarian",
+        "Walnut",
+        "Weeknight"
+      ],
+      "rating": 4.61,
+      "reason": "Store-bought ravioli and frozen peas do most of the work. Basil and lemon keep it bright."
+    }
+  ],
+  "suggestions": [
+    "Something with fewer ingredients",
+    "I’d like pasta",
+    "Make it dairy-free"
+  ]
+}
