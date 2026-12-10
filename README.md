@@ -1,6 +1,6 @@
-# Ask BA browser preview
+# Find a recipe browser preview
 
-A browser preview of Ask BA within the Bon Appétit app, based on the released BA iOS 8.1.0 source. It is a web representation for review, not a running iOS build or a guarantee of exact runtime appearance.
+A browser preview of Find a recipe within the Bon Appétit app, based on the released BA iOS 8.1.0 source. It is a web representation for review, not a running iOS build or a guarantee of exact runtime appearance.
 
 Live AI chat and live recipe search are not connected on this shared preview yet. The Example conversation button shows a saved example using BA recipes; it is not a live AI response.
 
